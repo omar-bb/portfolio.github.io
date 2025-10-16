@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: #f8f8f8;
+    line-height: 1.5;
+}
+
+header {
+    padding: 20px;
+    background-color: #D1D3D4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    width: 60px;
+    height: 60px;
+    margin-right: 15px;
+}
+
+header h1,
+section h2 {
+    transform: translateX(-40px);
+    opacity: 0;
+    animation: slideIn 0.7s ease-out forwards;
+}
+
+header h1 { animation-delay: 0.05s; }
+section h2 { animation-delay: 0.18s; }
+
+section h2 {
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    transition: color 0.4s ease;
+}
+
+section h2:hover {
+    color: #E2A16F;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #FFF0DD;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    flex: 1;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    display: block;
+    text-align: center;
+    padding: 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #E2A16F;
+    color: white;
+    transform: scale(1.05);
+}
+
+main {
+    padding: 20px;
+    max-width: 960px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+article, section {
+    margin-bottom: 30px;
+}
+
+video, audio {
+    width: 100%;
+    max-width: 480px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+svg {
+    width: 120px;
+    height: 120px;
+    margin: 20px 0;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header h1,
+    section h2 {
+        animation: none;
+        transform: none;
+        opacity: 1;
+    }
+}
+
+aside {
+    width: 40%;
+    padding: 1rem;
+    margin-left: 1rem;
+    float: right;
+    box-shadow: inset 5px 0 5px -5px #86B0BD;
+    font-style: italic;
+    color: #29627e;
+    background-color: #f0f8ff;
+}
+
+aside p {
+    margin: 0.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f0f0f0;
+}
+
+tbody tr:hover {
+    background-color: #E2A16F;
+    color: white;
+}
+
+tfoot td {
+    font-weight: bold;
+    background-color: #FFF0DD;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    background-color: #E2A16F;
+    color: #fff;
+    gap: 10px; 
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    gap: 20px; 
+    padding: 0;
+    margin: 0;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+form {
+    max-width: 700px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    display: grid;
+    gap: 1rem;
+}
+
+fieldset {
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"], input[type="email"], input[type="url"], 
+input[type="number"], input[type="password"], input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    border-color: #E2A16F;
+    outline: none;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #E2A16F;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #D18C5B;
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+        float: none;
+        margin: 10px 0;
+    }
+
+    table, video {
+        width: 100%;
+    }
+
+    form {
+        display: block;
+    }
+}

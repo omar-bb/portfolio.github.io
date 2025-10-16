@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Premier Site Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">
+            <img src="logo.jpg" alt="Logo">Mon Premier Site Web HTML
+        </h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li class="menu"><a href="#">Accueil</a></li>
+            <li class="menu"><a href="#">Présentation</a></li>
+            <li class="menu"><a href="#">Projets</a></li>
+            <li class="menu"><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="content-wrapper">
+        <main>
+            <article>
+                <h2>Présentation</h2>
+                <p>Yo, I’m Omar Twobs, the kind of player who drops into every lobby ready to grind XP and level up IRL. I build fast, adapt quicker, and never rage quit when challenges pop up. Just like in Fortnite, I’m all about strategy, teamwork, and hitting that Victory Royale. Whether it’s cranking 90s, clutching with the squad, or solo-queuing through tough zones, I bring the same energy to real life: focus, creativity, and always keeping it legendary.</p>
+            </article>
+
+            <section>
+                <h2>Une vidéo stylée</h2>
+                <video controls poster="thumbnail.jpg">
+                    <source src="movie.mp4" type="video/mp4">
+                    <source src="movie.ogg" type="video/ogg">
+                    Votre navigateur ne supporte pas la vidéo.
+                </video>
+            </section>
+
+            <section>
+                <h2>Un fichier audio</h2>
+                <audio controls loop>
+                    <source src="audio.mp3" type="audio/mp3">
+                    Votre navigateur ne supporte pas l'audio.
+                </audio>
+            </section>
+
+            <section>
+                <h2>Un SVG stylé</h2>
+                <svg>
+                    <circle cx="50" cy="50" r="40" fill="blue"/>
+                </svg>
+            </section>
+
+            <section>
+                <h2>Emploi du temps</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th colspan="4">Emploi Du Temps</th>
+                        </tr>
+                        <tr>
+                            <th>Jour</th>
+                            <th colspan="3">Matières</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lundi</td>
+                            <td>Dev Web</td>
+                            <td>Systèmes d'exploitation</td>
+                            <td>Analyse</td>
+                        </tr>
+                        <tr>
+                            <td>Mardi</td>
+                            <td>Programmation</td>
+                            <td>Algèbre</td>
+                            <td>Français</td>
+                        </tr>
+                        <tr>
+                            <td>Jeudi</td>
+                            <td>Base de données</td>
+                            <td>Analyse</td>
+                            <td>Dev Web</td>
+                        </tr>
+                        <tr>
+                            <td>Vendredi</td>
+                            <td>Programmation</td>
+                            <td>Anglais</td>
+                            <td>Traitement du signal</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">Bonne chance !</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+        </main>
+
+        <aside>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam, quasi totam hic illo aliquid molestias aspernatur minima ut voluptas quam, repellat sint mollitia, deserunt enim beatae omnis magni velit numquam.</p>
+        </aside>
+    </div>
+
+    <footer>
+        <h2>Contact</h2>
+        <ul>
+            <li><a href="mailto:example@mail.com">Email</a></li>
+            <li><a href="tel:+123456789">Phone number</a></li>
+            <li><a href="https://linkedin.com">Linkedin</a></li>
+        </ul>
+    </footer>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Informations personnelles</legend>
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
+
+            <label for="site">Site personnel :</label>
+            <input type="url" id="site" name="site" placeholder="https://monsite.com">
+
+            <label for="age">Âge :</label>
+            <input type="number" id="age" name="age" min="18" max="99" required>
+
+            <label for="date">Date de naissance :</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="pwd">Mot de passe :</label>
+            <input type="password" id="pwd" name="pwd" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Préférences</legend>
+            <label><input type="checkbox" name="newsletter"> S'abonner à la newsletter</label>
+
+            <p>Sexe :</p>
+            <label><input type="radio" name="sexe" value="Homme"> Homme</label>
+            <label><input type="radio" name="sexe" value="Femme"> Femme</label>
+            <label><input type="radio" name="sexe" value="Autre"> Autre</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Champs spéciaux</legend>
+            <label for="id">Identifiant (readonly) :</label>
+            <input type="text" id="id" name="id" value="12345" readonly>
+
+            <label for="bloc">Champ bloqué (disabled) :</label>
+            <input type="text" id="bloc" name="bloc" value="Non modifiable" disabled>
+
+            <label for="num">Numéro (8 chiffres) :</label>
+            <input type="text" id="num" name="num" pattern="[0-9]{8}" placeholder="XXXXXXXX">
+        </fieldset>
+
+        <button type="submit">S’inscrire</button>
+    </form>
+</body>
+</html>
